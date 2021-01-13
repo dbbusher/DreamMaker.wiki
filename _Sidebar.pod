@@ -1,1 +1,1 @@
-=head2 L<Exhange|https://www.probit.com/app>
+=head2 L<Mining Pi|https://minepi.com/DreamMaker8>
